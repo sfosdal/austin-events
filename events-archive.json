@@ -3824,6 +3824,100 @@
     "checked": "2026-11-23T00:43:39.785Z",
     "from": 19.5
    }
+  },
+  {
+   "venue": "Antone's",
+   "title": "Dumpstaphunk's 5th Annual Phunksgiving - Two Night Pass",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.ticketmaster.com/dumpstaphunks-5th-annual-phunksgiving-two-night-austin-texas-11-27-2026/event/3A006511E6B997E9",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Dolly Parton's Smoky Mountain Christmas Carol",
+   "date": "2026-11-27",
+   "time": "17:00:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Emo's",
+   "title": "Grief Sucks: A One Man Show By KevOnStage",
+   "date": "2026-11-27",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/grief-sucks-a-one-man-show-austin-texas-11-27-2026/event/3A0064E6E42CC53F",
+   "age21": true,
+   "type": "arts",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-23T00:56:59.990Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "Tyler Dial",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aa9f34022f3b90001f71489",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Michael Martin Murphey's Cowboy Christmas",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "Poi Dog Pondering",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mohawk",
+   "title": "Montell Fish",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://mohawkaustin.com/"
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "Rescheduled: Hot Since 82 + Avision",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://wl.seetickets.us/event/Rescheduled-Hot-Since-82-Avision-at-The-Concourse-Project/702026?afflky=TheConcourseProject",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Dumpstaphunk's 5th Annual Phunksgiving w/ Kam Franklin",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/dumpstaphunks-5th-annual-phunksgiving-w-kam-austin-texas-11-27-2026/event/3A00650FF3141DA9",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 233,
+    "resale": 0,
+    "checked": "2026-11-23T00:57:03.144Z",
+    "from": 36.5
+   }
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "Free with Rsvp: Danny Avila",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://wl.seetickets.us/event/FREE-with-RSVP-Danny-Avila-at-The-Concourse-Project/712411?afflky=TheConcourseProject",
+   "type": "concert"
   }
  ]
 }
