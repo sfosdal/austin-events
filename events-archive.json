@@ -3918,6 +3918,118 @@
    "time": "22:00",
    "url": "https://wl.seetickets.us/event/FREE-with-RSVP-Danny-Avila-at-The-Concourse-Project/712411?afflky=TheConcourseProject",
    "type": "concert"
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Austin Spurs vs Mexico City Capitanes",
+   "date": "2026-11-28",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/austin-spurs-vs-mexico-city-capitanes-cedar-park-texas-11-28-2026/event/3A00651C8F757E4B",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-25T00:20:00.788Z",
+    "from": 40.25
+   }
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Miss May I and Born Of Osiris: The Perpetual Iron Tour",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://comeandtakeitproductions.com/event/miss-may-i-and-born-of-osiris-the-perpetual-iron-tour/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Scoot Inn",
+   "title": "Ripe",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/ripe-austin-texas-11-28-2026/event/3A006518B3D5A9E5",
+   "type": "concert",
+   "tickets": {
+    "box": 749,
+    "resale": 0,
+    "checked": "2026-11-25T00:20:02.894Z",
+    "from": 14
+   }
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "ST37, Life Skills Department, Microscopic Telescope",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6afb86aa55283d0001c4594d",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Bob Schneider & The Moonlight Orchestra",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "The 36th Annual John Lennon Tribute with The #9 Orchestra",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Outlander in Concert",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://texasperformingarts.org/"
+  },
+  {
+   "venue": "Mohawk",
+   "title": "Pretty Sick w/ Sex Week",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://mohawkaustin.com/"
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "Green Velvet + Airrica",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "url": "https://wl.seetickets.us/event/Green-Velvet-Airrica-at-The-Concourse-Project/705130?afflky=TheConcourseProject",
+   "type": "concert"
+  },
+  {
+   "venue": "Emo's",
+   "title": "Punchis! Punchis! Banda Rave",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/punchis-punchis-banda-rave-austin-texas-11-28-2026/event/3A00653E98A19FF5",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 1407,
+    "resale": 0,
+    "checked": "2026-11-25T00:20:05.294Z",
+    "from": 20
+   }
+  },
+  {
+   "venue": "Antone's",
+   "title": "Dumpstaphunk's 5th Annual Phunksgiving w/ Uncle Roy & Spice",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/dumpstaphunks-5th-annual-phunksgiving-w-uncle-austin-texas-11-28-2026/event/3A00650FF3151DAE",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 211,
+    "resale": 0,
+    "checked": "2026-11-25T00:20:07.294Z",
+    "from": 36.5
+   }
   }
  ]
 }
