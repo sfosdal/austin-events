@@ -4030,6 +4030,51 @@
     "checked": "2026-11-25T00:20:07.294Z",
     "from": 36.5
    }
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Austin Spurs vs Mexico City Capitanes",
+   "date": "2026-11-29",
+   "time": "15:00:00",
+   "url": "https://www.ticketmaster.com/austin-spurs-vs-mexico-city-capitanes-cedar-park-texas-11-29-2026/event/3A00651C8FB97F29",
+   "type": "sports",
+   "tickets": {
+    "box": 725,
+    "resale": 0,
+    "checked": "2026-11-25T00:32:01.119Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "AS I Lay Dying: The Final Dates Celebrating 20 Years of ‘Shadows Are Security’ – Austin",
+   "date": "2026-11-29",
+   "time": "18:30",
+   "url": "https://comeandtakeitproductions.com/event/as-i-lay-dying-the-final-dates-celebrating-20-years-of-shadows-are-security-austin/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Beat",
+   "date": "2026-11-29",
+   "time": "20:00:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Project Pat",
+   "date": "2026-11-29",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/project-pat-austin-texas-11-29-2026/event/3A006505D09FC67D",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 10,
+    "resale": 0,
+    "checked": "2026-11-25T00:32:03.613Z",
+    "from": 141.5
+   }
   }
  ]
 }
