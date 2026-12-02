@@ -4106,6 +4106,38 @@
     "checked": "2026-11-30T01:01:53.381Z",
     "from": 30
    }
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Darkest Hour",
+   "date": "2026-12-01",
+   "time": "18:00",
+   "url": "https://comeandtakeitproductions.com/event/darkest-hour/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Buena Vista Social Club (Touring)",
+   "date": "2026-12-01",
+   "time": "19:30:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Eric Benet",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "Chainsaw Magazine Release Party ft. DJ’s Millhouse The Most & Greg Ashley",
+   "date": "2026-12-01",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6b05efd6f62f040001cbb827",
+   "type": "concert"
   }
  ]
 }
