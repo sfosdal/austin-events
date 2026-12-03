@@ -4138,6 +4138,46 @@
    "time": "21:00",
    "url": "https://dice.fm/event/6b05efd6f62f040001cbb827",
    "type": "concert"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "D. R. I.",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://comeandtakeitproductions.com/event/d-r-i/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Buena Vista Social Club (Touring)",
+   "date": "2026-12-02",
+   "time": "19:30:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "“Psychic Dreams” ft. Maurice Duane, DB King, Leila Sunier, Mason Kinard,Blue Minor, DJ Big Nalgas",
+   "date": "2026-12-02",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aff4cb7cb1f7900015ac4db",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Victoria Monét - Frequency Of Love Tour",
+   "date": "2026-12-02",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1595745/victoria-monet-tickets?skin=acllive",
+   "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas Longhorns Womens Basketball vs. Louisville Cardinals Womens Basketball",
+   "date": "2026-12-02",
+   "time": "20:15:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports"
   }
  ]
 }
