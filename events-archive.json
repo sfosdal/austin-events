@@ -4178,6 +4178,78 @@
    "time": "20:15:00",
    "url": "https://www.moodycenteratx.com/events",
    "type": "sports"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Under The Rock & SIMS w/ West Texas Exiles, Louisiana Surf Department & Caroline Hale",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "url": "https://antonesnightclub.com/tm-event/under-the-rock-sims-w-west-texas-exiles-louisiana-surf-department-caroline-hale/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Buena Vista Social Club (Touring)",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Extreme Dwarfanators Wrestling",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://comeandtakeitproductions.com/event/extreme-dwarfanators-wrestling-5/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "Ash and the Endings w/ Larsen West and The Boleys",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae8a47c539fb50001cb02ac",
+   "type": "concert"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "Michael Smoak",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.acllive.com/event/2026-12-03-michael-smoak-at-8-pm",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Los Tucanes de Tijuana",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Mohawk",
+   "title": "Danny Brown - Mohawk 20th Anniversary",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://mohawkaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "Franky Rizardo presents FLOW (Extended Set) | Austin",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "url": "https://wl.seetickets.us/event/Franky-Rizardo-presents-FLOW-Extended-Set-Austin/702951?afflky=TheConcourseProject",
+   "type": "concert"
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "Franky Rizardo presents FLOW (Extended Set) | Austin - Ages 21+",
+   "date": "2026-12-03",
+   "time": "21:00:00",
+   "url": "https://concourseproject.com/calendar/",
+   "type": "concert"
   }
  ]
 }
