@@ -4250,6 +4250,94 @@
    "time": "21:00:00",
    "url": "https://concourseproject.com/calendar/",
    "type": "concert"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Eyes Set To Kill: Guilty Pleasures Tour",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "url": "https://comeandtakeitproductions.com/event/eyes-set-to-kill-guilty-pleasures-tour/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Sagebrush",
+   "title": "Emily Nenni Live in Austin",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6acbf15ec14e25000144a610",
+   "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Disney Descendants, ZOMBIES & Camp Rock",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://moodycenteratx.com/event/disney-worlds-collide/",
+   "type": "concert"
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "for KING + Country - A Drummer Boy Christmas The 2026 Arena Tour",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/for-king-country-a-drummer-boy-cedar-park-texas-12-04-2026/event/3A0064EFD6C1DC2A",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Holiday Hope ft. Bo Staloch, Buffalo Hunt, Mélat, Monica Valli, Ruby Stewart, Taméca Jones & More",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://antonesnightclub.com/tm-event/holiday-hope/",
+   "type": "concert"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "Almost Woodstock '99 w/ Tributes to Limp Bizkit, Linkin Park, Rage Against The Machine, Incubus",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ac41005a018510001a5fddd",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Kansas",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "John R. Miller",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Buena Vista Social Club (Touring)",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mohawk",
+   "title": "Black Angels",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://mohawkaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "Maceo Plex",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://wl.seetickets.us/event/Maceo-Plex-at-The-Concourse-Project/707058?afflky=TheConcourseProject",
+   "type": "concert"
   }
  ]
 }
