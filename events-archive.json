@@ -4338,6 +4338,77 @@
    "time": "21:00",
    "url": "https://wl.seetickets.us/event/Maceo-Plex-at-The-Concourse-Project/707058?afflky=TheConcourseProject",
    "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Buena Vista Social Club (Touring)",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Atxmp Showcase 2026 Featuring Know Suffer and more!",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "url": "https://comeandtakeitproductions.com/event/atxmp-showcase-2026-featuring-know-suffer-and-more/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "The Jazz Room: Marvin Gaye in a Night of Soul",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://antonesnightclub.com/tm-event/the-jazz-room-marvin-gaye-in-a-night-of-soul-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "Ostry, Honey Son, Lunar Gold, Tim Kile & The Vines of Love, Obsolete Machines",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b049f7e3568c40001a29d73",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Ben Schwartz",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "American Aquarium",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Buena Vista Social Club (Touring)",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Mohawk",
+   "title": "The Impossibles - Mohawk 20th Anniversary",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://mohawkaustin.com/"
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "TRYM + Lammer + Clawz",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://wl.seetickets.us/event/TRYM-Lammer-Clawz-at-The-Concourse-Project/706853?afflky=TheConcourseProject",
+   "type": "concert"
   }
  ]
 }
