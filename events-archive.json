@@ -4409,6 +4409,55 @@
    "time": "21:00",
    "url": "https://wl.seetickets.us/event/TRYM-Lammer-Clawz-at-The-Concourse-Project/706853?afflky=TheConcourseProject",
    "type": "concert"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Babe Haven",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://comeandtakeitproductions.com/event/babe-haven/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vinyl Beauty Bar",
+   "title": "Harmony Sisters Winter Awards & Party!",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://dice.fm/event/6ad60c1d1d86580001b31220",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Buena Vista Social Club (Touring)",
+   "date": "2026-12-06",
+   "time": "18:30:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "Echos w/ Summer Hoop",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "The Nimbus w/ Mass Minor, Weird Wolves, Sylvia Black & DJ Spider Goddess",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6afb8305717c03000130d2a8",
+   "type": "concert"
+  },
+  {
+   "venue": "Hotel Vegas",
+   "title": "Obed Padilla",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ada81a589e14f00014bba8e",
+   "type": "concert"
   }
  ]
 }
