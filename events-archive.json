@@ -4458,6 +4458,29 @@
    "time": "20:00",
    "url": "https://dice.fm/event/6ada81a589e14f00014bba8e",
    "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Blue Monday w/ Soul Man Sam & Lindsay Beaver ",
+   "date": "2026-12-07",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-monday-w-soul-man-sam-austin-texas-12-07-2026/event/3A00656CF2A2CC37",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 346,
+    "resale": 0,
+    "checked": "2026-12-07T23:38:23.154Z",
+    "from": 13.5
+   }
+  },
+  {
+   "venue": "ACL Live",
+   "title": "A Magical Cirque Christmas (Touring)",
+   "date": "2026-12-07",
+   "time": "19:30:00",
+   "url": "http://acl-live.com/",
+   "type": "arts"
   }
  ]
 }
