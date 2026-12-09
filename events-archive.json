@@ -4481,6 +4481,43 @@
    "time": "19:30:00",
    "url": "http://acl-live.com/",
    "type": "arts"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Insomnium and Amorphis",
+   "date": "2026-12-08",
+   "time": "18:30",
+   "url": "https://comeandtakeitproductions.com/event/insomnium-and-amorphis/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas Longhorns Mens Basketball vs. Jackson State Tigers Mens Basketball",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SECN+"
+    ]
+   }
+  },
+  {
+   "venue": "ACL Live",
+   "title": "A Live Conversation with Chevy Chase following a screening of National Lampoon???s Christmas Vacation",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "http://acl-live.com/",
+   "type": "movie"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "Linda Gail Lewis \"Sister of The Killer Jerry Lee Lewis!\" & Danny B Harvey w/ Annie Marie & Bobby Trimble",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b099f515157ec0001af0f3f",
+   "type": "concert"
   }
  ]
 }
