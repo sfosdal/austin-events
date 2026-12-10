@@ -4518,6 +4518,65 @@
    "time": "20:00",
    "url": "https://dice.fm/event/6b099f515157ec0001af0f3f",
    "type": "concert"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Sober Sessions Featuring Cartel, Emily Wolfe and Nolo",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "url": "https://comeandtakeitproductions.com/event/sober-sessions-featuring-cartel-emily-wolfe-and-nolo/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Beartooth: Pure Ecstasy World Tour",
+   "date": "2026-12-09",
+   "time": "18:30:00",
+   "url": "https://www.axs.com/events/1449718/beartooth-tickets?skin=acllive",
+   "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-austin-texas-12-09-2026/event/3A006510C43173A4",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:46:58.805Z",
+    "from": 64
+   }
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Austin Spurs vs Memphis Hustle",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/austin-spurs-vs-memphis-hustle-cedar-park-texas-12-09-2026/event/3A00651C8FDD7F73",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-09T02:47:19.047Z",
+    "from": 29.95
+   }
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "ATXplained Live",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://texasperformingarts.org/"
+  },
+  {
+   "venue": "Hotel Vegas",
+   "title": "DUSTY",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aed15b59180b80001b9cb47",
+   "type": "concert"
   }
  ]
 }
