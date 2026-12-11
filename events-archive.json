@@ -4577,6 +4577,60 @@
    "time": "20:00",
    "url": "https://dice.fm/event/6aed15b59180b80001b9cb47",
    "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas Longhorns Womens Basketball vs. Arkansas State Red Wolves Womens Basketball",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "Jelly Ellington",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.3tenaustin.com/"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "The Vision, Evan Charles, Moving Panoramas",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b04a33726b2850001809aeb",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Live from Laurel Canyon - Stories of American Folk Rock",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "The Basement Yard",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Venna w/ Khal!l",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/venna-w-khall-austin-texas-12-10-2026/event/3A006505C80EBA86",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 200,
+    "resale": 0,
+    "checked": "2026-12-10T00:37:57.342Z",
+    "from": 26.5
+   }
   }
  ]
 }
