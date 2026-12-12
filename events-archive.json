@@ -4631,6 +4631,92 @@
     "checked": "2026-12-10T00:37:57.342Z",
     "from": 26.5
    }
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "A Very Metal Christmas 15",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://comeandtakeitproductions.com/event/a-very-metal-christmas-15/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hotel Vegas",
+   "title": "BARB, Rococo Disco, Sriyam",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6b00be2fbafb90000110be60",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Texas Stars vs Grand Rapids Griffins",
+   "date": "2026-12-11",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/texas-stars-vs-grand-rapids-griffins-cedar-park-texas-12-11-2026/event/3A006513D61A2275",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T01:37:14.626Z",
+    "from": 37.15
+   }
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Sonic Guild Ball",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://www.acllive.com/event/2026-12-11-sonic-guild-ball-at-8-pm",
+   "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "TYLA",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://moodycenteratx.com/event/tyla-26/",
+   "type": "concert"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "The Trips W/ Seth Celdran And Cnmn",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6af79d7563a151000100bbc6",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Blue October",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Joshua Ray Walker",
+   "date": "2026-12-11",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/joshua-ray-walker-austin-texas-12-11-2026/event/3A0064EDDF80C037",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 207,
+    "resale": 0,
+    "checked": "2026-12-10T01:37:17.024Z",
+    "from": 23.5
+   }
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "Rossi. + Blaise Bracic",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "url": "https://wl.seetickets.us/event/Rossi-Blaise-Bracic-at-The-Concourse-Project/701142?afflky=TheConcourseProject",
+   "type": "concert"
   }
  ]
 }
