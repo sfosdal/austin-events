@@ -4786,6 +4786,71 @@
    "time": "22:00",
    "url": "https://dice.fm/event/6aaaef2c8933a7000169c1a1",
    "type": "concert"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "The Rock and Roll Playhouse",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "url": "https://www.acllive.com/event/2026-12-13-the-rock-and-roll-playhouse-at-12-pm",
+   "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas Longhorns Womens Basketball vs. Texas Rio Grande Valley Vaqueros Womens Basketball",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Charlie Brown Christmas",
+   "date": "2026-12-13",
+   "time": "16:00:00",
+   "url": "https://texasperformingarts.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Upon A Burning Body – Austin",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://comeandtakeitproductions.com/event/upon-a-burning-body-austin-2/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "People in Black, Death Palmz, Rain Boar",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b0f4ca83c4fbf0001d6d09f",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Molly Tuttle x Marty Stuart: Guitars on Fire",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "Grieves w/ Mouse Powell",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Gary Clark Jr. w/ Kydd Jones",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/gary-clark-jr-w-kydd-jones-austin-texas-12-13-2026/event/3A00658ADAA3ED18",
+   "age21": true,
+   "type": "concert"
   }
  ]
 }
