@@ -4851,6 +4851,36 @@
    "url": "https://www.ticketmaster.com/gary-clark-jr-w-kydd-jones-austin-texas-12-13-2026/event/3A00658ADAA3ED18",
    "age21": true,
    "type": "concert"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "The Bunny The Bear",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://comeandtakeitproductions.com/event/the-bunny-the-bear/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Clifford Antone Foundation Members Event: C.J. Chenier & the Red Hot Louisiana Band",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://antonesnightclub.com/tm-event/clifford-antone-foundation-members-event-c-j-chenier-the-red-hot-louisiana-band/",
+   "type": "concert"
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Austin Spurs vs Texas Legends",
+   "date": "2026-12-14",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/austin-spurs-vs-texas-legends-cedar-park-texas-12-14-2026/event/3A00651C90128058",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-10T02:32:07.153Z",
+    "from": 29.95
+   }
   }
  ]
 }
