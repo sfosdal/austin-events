@@ -4881,6 +4881,30 @@
     "checked": "2026-12-10T02:32:07.153Z",
     "from": 29.95
    }
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Femme Fatality I Featuring Limerence*",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "url": "https://comeandtakeitproductions.com/event/femme-fatality-i-featuring-limerence/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Underoath - Define the Great Line 20th Anniversary Tour",
+   "date": "2026-12-15",
+   "time": "18:30:00",
+   "url": "https://www.axs.com/events/1473793/underoath-tickets?skin=acllive",
+   "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Pentatonix",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://moodycenteratx.com/event/pentatonix26/",
+   "type": "concert"
   }
  ]
 }
