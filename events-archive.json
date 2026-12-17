@@ -4905,6 +4905,70 @@
    "time": "19:00",
    "url": "https://moodycenteratx.com/event/pentatonix26/",
    "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas WBB vs. Little Rock",
+   "date": "2026-12-16",
+   "time": "11:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas Longhorns Womens Basketball Vs Little Rock (Time TBA/SUBJECT To Change)",
+   "date": "2026-12-16",
+   "time": "12:00:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN2"
+    ]
+   }
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Taken By Tides: Ghost Vibrations Tour",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "url": "https://comeandtakeitproductions.com/event/taken-by-tides-ghost-vibrations-tour/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Austin Spurs vs Texas Legends",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/austin-spurs-vs-texas-legends-cedar-park-texas-12-16-2026/event/3A00651C904480EC",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:40:42.143Z",
+    "from": 29.95
+   }
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas Longhorns Mens Basketball vs. Memphis Tigers Mens Basketball",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN2"
+    ]
+   }
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Blind Boys of Alabama & Asleep At The Wheel - Go Tell It On The Mountain - A Lone Star Holiday Celebration",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
   }
  ]
 }
