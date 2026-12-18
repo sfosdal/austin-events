@@ -4969,6 +4969,59 @@
    "time": "20:00:00",
    "url": "http://acl-live.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Silent Civilian: ‘Rebirth of the Temple’ 20th Anniversary",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://comeandtakeitproductions.com/event/silent-civilian-rebirth-of-the-temple-20th-anniversary/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "The 13th Floor",
+   "title": "Megafauna, Killer Kaya, Semihelix, Jake Garcia, DJ Brother Jamal + Cake Burger Light Show & Play To The Plants",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6b00b027e94b770001b0a49d",
+   "type": "concert"
+  },
+  {
+   "venue": "Bass Concert Hall",
+   "title": "Ballet Afrique presents Duke Ellington's The Nutcracker Suite",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://texasperformingarts.org/"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "Robert Earl Keen w/ Drayton Farley",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "Deep Eddies Band",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.3tenaustin.com/"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Tanner Usrey w/ Cam Allen",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/tanner-usrey-w-cam-allen-austin-texas-12-17-2026/event/3A00650FEB5EF883",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 158,
+    "resale": 0,
+    "checked": "2026-12-15T23:40:44.158Z",
+    "from": 23.5
+   }
   }
  ]
 }
