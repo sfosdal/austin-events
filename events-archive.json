@@ -5022,6 +5022,75 @@
     "checked": "2026-12-15T23:40:44.158Z",
     "from": 23.5
    }
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Killswitch Enraged: A Tribute to Killswitch Engage",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "url": "https://comeandtakeitproductions.com/event/killswitch-enraged-a-tribute-to-killswitch-engage/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "DJ Mel",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Texas Stars vs Chicago Wolves",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/texas-stars-vs-chicago-wolves-cedar-park-texas-12-18-2026/event/3A006513D7FA266A",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T23:41:50.061Z",
+    "from": 37.15
+   }
+  },
+  {
+   "venue": "ACL Live",
+   "title": "William Beckmann - Las Posadas Tour",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1645202/william-beckmann-tickets?skin=acllive&_gl=1*18ycnxl*_gcl_aw*R0NMLjE3OTcyNzcxNDIuQ2owS0NRaUF4UDdZQmhER0FSSXNBR1k0M2NNUUViYUFVcUEwbWJaSmJPVzBWQlA5eEhGbVJGZEZZd2t0MmdCSkIyQ1FNb0RnZ2VFZTJXY2FBcFRWRUFMd193Y0I.*_gcl_dc*R0",
+   "type": "concert"
+  },
+  {
+   "venue": "Mohawk",
+   "title": "The Sword - Mohawk 20th Anniversary",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://mohawkaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Antone's R&B Christmas: LaLa Brooks (The Crystals), Willie Buck & More",
+   "date": "2026-12-18",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/antones-rb-christmas-lala-brooks-the-austin-texas-12-18-2026/event/3A00655101205CA8",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 323,
+    "resale": 0,
+    "checked": "2026-12-15T23:41:52.901Z",
+    "from": 10
+   }
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "Ferry Corsten b2b Markus Schulz",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://wl.seetickets.us/event/Ferry-Corsten-b2b-Markus-Schulz-at-The-Concourse-Project/701145?afflky=TheConcourseProject",
+   "type": "concert"
   }
  ]
 }
