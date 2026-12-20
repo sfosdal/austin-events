@@ -5091,6 +5091,108 @@
    "time": "21:00",
    "url": "https://wl.seetickets.us/event/Ferry-Corsten-b2b-Markus-Schulz-at-The-Concourse-Project/701145?afflky=TheConcourseProject",
    "type": "concert"
+  },
+  {
+   "venue": "DKR Stadium",
+   "title": "College Football Playoff First Round: Boise State at Texas Longhorns",
+   "date": "2026-12-19",
+   "time": "14:30:00",
+   "url": "https://texaslonghorns.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "TNT"
+    ],
+    "radio": [
+     "ERADM"
+    ]
+   }
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "Rock & Roll Rebel",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://comeandtakeitproductions.com/event/rock-roll-rebel/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "Hotel Vegas",
+   "title": "Merry KISS-MAS",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6af2330bb93e4f0001d59236",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "Texas Stars vs Chicago Wolves",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/texas-stars-vs-chicago-wolves-cedar-park-texas-12-19-2026/event/3A006513D82226BE",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T00:41:57.742Z",
+    "from": 37.15
+   }
+  },
+  {
+   "venue": "Mohawk",
+   "title": "Lucy Bedroque w/ pinponpanpon",
+   "date": "2026-12-19",
+   "time": "19:00:00",
+   "url": "https://mohawkaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Vinyl Beauty Bar",
+   "title": "Holly Dolly Holiday Hootenanny! w/ Dolly Patrón!",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b10a3bc656c900001f5c9ca",
+   "type": "concert"
+  },
+  {
+   "venue": "ACL Live",
+   "title": "A Drag Queen Christmas (18 and Over)",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "http://acl-live.com/",
+   "type": "arts"
+  },
+  {
+   "venue": "3TEN ACL Live",
+   "title": "SKYROCKET!",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.3tenaustin.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "Soulhat w/ English Teeth",
+   "date": "2026-12-19",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/soulhat-w-english-teeth-austin-texas-12-19-2026/event/3A006564E241BE4D",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 186,
+    "resale": 0,
+    "checked": "2026-12-19T00:42:00.005Z",
+    "from": 36.5
+   }
+  },
+  {
+   "venue": "The Concourse Project",
+   "title": "INZO at The Concourse Project - Ages 18+",
+   "date": "2026-12-19",
+   "time": "21:00:00",
+   "url": "https://concourseproject.com/calendar/",
+   "type": "concert"
   }
  ]
 }
