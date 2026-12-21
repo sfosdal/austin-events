@@ -5193,6 +5193,44 @@
    "time": "21:00:00",
    "url": "https://concourseproject.com/calendar/",
    "type": "concert"
+  },
+  {
+   "venue": "Antone's",
+   "title": "The Jazz Room: Holiday Special",
+   "date": "2026-12-20",
+   "time": "16:00",
+   "url": "https://antonesnightclub.com/tm-event/the-jazz-room-holiday-special/",
+   "type": "concert"
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas MBB vs. Prairie View A&M",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "url": "https://moodycenteratx.com/event/texas-mbb-pvamu/",
+   "type": "sports"
+  },
+  {
+   "venue": "Come and Take It Live",
+   "title": "The Ill Winter Arc",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "url": "https://comeandtakeitproductions.com/event/the-ill-winter-arc/come-and-take-it-live/",
+   "type": "concert"
+  },
+  {
+   "venue": "H-E-B Center",
+   "title": "A Very Merry Symphony ft. Austin Symphony Orchestra ",
+   "date": "2026-12-20",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/a-very-merry-symphony-ft-austin-cedar-park-texas-12-20-2026/event/3A0064D9A3D4A583",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:51:22.868Z",
+    "from": 47.1
+   }
   }
  ]
 }
