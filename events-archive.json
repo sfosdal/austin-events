@@ -5231,6 +5231,34 @@
     "checked": "2026-12-20T20:51:22.868Z",
     "from": 47.1
    }
+  },
+  {
+   "venue": "Moody Center",
+   "title": "Texas Longhorns Mens Basketball vs. Prairie View A & M Panthers Mens Basketball",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://www.moodycenteratx.com/events",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SECN+"
+    ]
+   }
+  },
+  {
+   "venue": "Antone's",
+   "title": "Blue Monday w/ Soul Man Sam & Brad Stivers",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/blue-monday-w-soul-man-sam-austin-texas-12-21-2026/event/3A00656CF370CED5",
+   "age21": true,
+   "type": "concert",
+   "tickets": {
+    "box": 360,
+    "resale": 0,
+    "checked": "2026-12-20T20:56:10.208Z",
+    "from": 11.5
+   }
   }
  ]
 }
